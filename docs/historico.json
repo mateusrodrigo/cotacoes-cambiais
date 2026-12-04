@@ -845,6 +845,19 @@
       "minima": 5.5863,
       "variacao": 0.0737,
       "variacao_percentual": 1.318093
+    },
+    {
+      "data": "2026-12-04",
+      "data_hora": "2026-12-04T04:26:24-03:00",
+      "timestamp": 1796369184,
+      "compra": 5.6603,
+      "venda": 5.6604,
+      "fonte": "AwesomeAPI",
+      "tipo": "mercado_indicativo",
+      "maxima": 5.6603,
+      "minima": 5.6601,
+      "variacao": 0.0002,
+      "variacao_percentual": 0.003534
     }
   ],
   "ptax": [

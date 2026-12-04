@@ -1,23 +1,23 @@
 {
   "par": "USD/BRL",
-  "coletado_em": "2026-12-03T17:46:35-03:00",
+  "coletado_em": "2026-12-04T07:27:57-03:00",
   "fontes": {
     "comercial": "AwesomeAPI",
     "ptax": "Banco Central do Brasil"
   },
   "ptax_consulta_atualizada": true,
   "comercial": {
-    "data": "2026-12-03",
-    "data_hora": "2026-12-03T17:46:31-03:00",
-    "timestamp": 1796330791,
-    "compra": 5.6651,
-    "venda": 5.6656,
+    "data": "2026-12-04",
+    "data_hora": "2026-12-04T04:26:24-03:00",
+    "timestamp": 1796369184,
+    "compra": 5.6603,
+    "venda": 5.6604,
     "fonte": "AwesomeAPI",
     "tipo": "mercado_indicativo",
-    "maxima": 5.6858,
-    "minima": 5.5863,
-    "variacao": 0.0737,
-    "variacao_percentual": 1.318093
+    "maxima": 5.6603,
+    "minima": 5.6601,
+    "variacao": 0.0002,
+    "variacao_percentual": 0.003534
   },
   "ptax": {
     "data": "2026-12-03",
