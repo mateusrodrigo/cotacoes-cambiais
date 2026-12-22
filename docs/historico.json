@@ -988,6 +988,19 @@
       "minima": 5.6535,
       "variacao": 0.0084,
       "variacao_percentual": 0.148157
+    },
+    {
+      "data": "2026-12-21",
+      "data_hora": "2026-12-21T19:30:05-03:00",
+      "timestamp": 1797892205,
+      "compra": 5.6419,
+      "venda": 5.6424,
+      "fonte": "AwesomeAPI",
+      "tipo": "mercado_indicativo",
+      "maxima": 5.6894,
+      "minima": 5.6416,
+      "variacao": -0.036,
+      "variacao_percentual": -0.634034
     }
   ],
   "ptax": [
@@ -2710,6 +2723,20 @@
       },
       "variacao": -0.0449,
       "variacao_percentual": -0.784279
+    },
+    {
+      "data": "2026-12-21",
+      "compra": 5.6753,
+      "venda": 5.6759,
+      "fonte": "Banco Central do Brasil",
+      "tipo_boletim": "Fechamento",
+      "confirmada": true,
+      "series_sgs": {
+        "compra": 10813,
+        "venda": 1
+      },
+      "variacao": -0.0048,
+      "variacao_percentual": -0.084506
     }
   ]
 }
